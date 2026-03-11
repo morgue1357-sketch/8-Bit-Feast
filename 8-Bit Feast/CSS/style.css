@@ -1,0 +1,388 @@
+   html { scroll-behavior: smooth;}    
+    
+ #menu{position:relative;}
+
+ .dish{position:absolute ;}
+
+
+    #menu{min-height: 100vh;
+      background-image:url("inner haii 1.gif");background-size:cover;
+         background-position:center bottom;
+         background-repeat:no-repeat;
+         background-color:transparent;
+         background-size: 115% 115%;
+         padding-top: 40px;
+         position: relative;
+        
+        }
+   
+    body{margin:0;}
+     img{display: block;}
+     #rest p, #menu h2, #menu p {margin: 0; padding: 0;}
+
+     .menu-title {
+        text-align: center;
+        font-family: 'press Start 2P', cursive;
+        font-size: 70px;
+        color:antiquewhite;
+        margin-top: 150px;
+        margin-bottom: 70px;
+       }
+
+       /* الليست حق المنيو  قياسات */
+
+       .menu-grid{
+         display:grid;
+         grid-template-columns:repeat(3,1fr); gap:12px;
+       }
+      /*الي تحت حق بياتركس محوس */
+       #menu {
+         position: relative;
+
+         .staff{
+            position: absolute;
+            width:220px;
+         }
+
+           #beatrix {
+            left: 1px;
+            top:7px;
+            width: auto;
+         }
+          #beatrix  img {
+            width: 500px;
+            height: auto;
+          }
+         .dish{
+          position : absolute;
+         }
+
+         .dish img {
+          width: 80px;
+          height: auto;
+          display: block;
+         }
+
+          .dish-title{
+            position: absolute;
+            top:50%;
+            left:120%;
+            transform: translateY(-50%);
+            font-family:'press Start 2P', cursive;
+            font-size:12px;
+            color: aliceblue;
+            white-space:nowrap;
+            text-align: left;
+            width:80px;
+         }
+
+         .dish-price{
+          position:absolute;
+          top:70%;
+          left: 110%;
+          transform: translateY(-50%);
+          font-family: 'Press Start 2P',cursive;
+          font-size: 12px;
+          color: rgb(231, 178, 4);
+          white-space: nowrap;
+
+         }
+
+       
+         #iced-coffee {
+          left: 500px;
+            top:200px;
+          }
+
+          #black-coffee {
+          left: 500px;
+            top:360px}
+
+       }
+
+       /*ماتركس*/
+
+    #matrix{
+      position: absolute;
+      left: 350px;
+      top:500px;
+      width: auto;
+    }
+    #matrix img {
+    width: 350px;
+    height: auto;
+    }
+    /*الاطباق متركس */
+    #cherry-pie{
+      position: absolute;
+      left: 650px;
+      top:600px; 
+    }
+    #donut{
+      position: absolute;
+      left: 650px;
+      top:750px;  
+    }
+
+    /*alyar*/
+
+     #alyar{
+      position: absolute;
+      left: 400px;
+      top:500px;
+      width: auto;
+    }
+     #alyar{
+      position: absolute;
+      left: 750px;
+      top:150px;
+      width: auto;
+    }
+    #alyar img {
+    width: 350px;
+    height: auto;
+    }
+
+    /*الاطباق*/
+
+      #cheesecake{
+      position: absolute;
+      left: 1050px;
+      top:210px; 
+    }
+
+     #sweet-roll{
+      position: absolute;
+      left: 1050px;
+      top:360px;  
+    }
+
+
+     /*hero*/
+
+     #hero{
+      position: absolute;
+      left: 400px;
+      top:500px;
+      width: auto;
+    }
+     #hero{
+      position: absolute;
+      left: 790px;
+      top:500px;
+      width: auto;
+    }
+    #hero img {
+    width: 350px;
+    height: auto;
+    }
+
+    /*الاطباق*/
+
+      #strdw-pie{
+      position: absolute;
+      left: 1050px;
+      top:730px; 
+    }
+
+     #strdw-cake{
+      position: absolute;
+      left: 1050px;
+      top:590px;  
+    }
+
+
+    /*discount*/
+    #discount{
+      position: absolute;
+      left: 1050px;
+      top:100px;  
+    }
+    
+
+
+
+    /*الصفحة الرابعه */
+
+   
+
+
+
+
+ #menu4{min-height: 100vh;
+      background-image:url("inner haii 2 .gif");background-size:cover;
+
+         background-position:center bottom;
+         background-repeat:no-repeat;
+         background-color:transparent;
+         background-size: 115% 115%;
+         padding-top: 50px;
+         position: relative;
+         z-index:1;
+        
+        }
+
+   #menu4 .menu-title {
+  margin-top: 80px;
+  font-size: 65px;
+  color: antiquewhite;
+  margin-top: 5px;
+}
+.dish-title{
+            position: absolute;
+            top:50%;
+            left:120%;
+            transform: translateY(-50%);
+            font-family:'press Start 2P', cursive;
+            font-size:12px;
+            color: aliceblue;
+            white-space:nowrap;
+            text-align: left;
+            width:80px;
+         }
+
+         .dish-price{
+          position:absolute;
+          top:70%;
+          left: 110%;
+          transform: translateY(-50%);
+          font-family: 'Press Start 2P',cursive;
+          font-size: 12px;
+          color: rgb(231, 178, 4);
+          white-space: nowrap;
+
+         }
+
+
+  /*Eve*/
+     
+     #Eve{
+      position: absolute;
+      left: 400px;
+      top:100px;
+      width: auto;
+      
+    }
+     #Eve{
+      position: absolute;
+      left: 20px;
+      top:150px;
+      width: auto;
+    }
+    #Eve img {
+    width: 350px;
+    height: auto;
+     
+    }
+
+    /*الاطباق*/
+
+      #Chocolate_Shake{
+      position: absolute;
+       left: 300px;
+      top:350px;
+    }
+
+     #Lemons{
+      position: absolute;
+     left: 300px;
+      top:230px;
+    }
+
+
+
+     /*Rosie*/
+     
+     #Rosie{
+      position: absolute;
+      left: 400px;
+      top:500px;
+      width: auto;
+      
+    }
+     #Rosie{
+      position: absolute;
+      left: 600px;
+      top:150px;
+      width: auto;
+    }
+    #Rosie img {
+    width: 350px;
+    height: auto;
+     
+    }
+
+    /*الاطباق*/
+
+      #chickens{
+      position: absolute;
+       left: 900px;
+      top:350px;
+    }
+
+     #fish{
+      position: absolute;
+     left: 900px;
+      top:230px;
+    }
+
+    
+     /*Ash*/
+     
+     #Ash{
+      position: absolute;
+      left: 400px;
+      top:500px;
+      width: auto;
+      
+    }
+     #Ash{
+      position: absolute;
+      left: 1100px;
+      top:150px;
+      width: auto;
+    }
+    #Ash img {
+    width: 350px;
+    height: auto;
+     
+    }
+
+    /*الاطباق*/
+
+      #sandwich{
+      position: absolute;
+       left: 1500px;
+      top:350px;
+    }
+
+     #Pizza{
+      position: absolute;
+     left: 1500px;
+      top:230px;
+    }
+
+    #staff-hours-title {
+    position:absolute;
+    top:1500px;
+    left: 200px;
+    font-size: 80px;
+    color:antiquewhite;
+    z-index:9999 ;
+    }
+    .staff-list {
+      position: absolute;
+      top:500px;
+      left: 200px;
+      font-family:'Press Start 2P', cursive;
+      font-size:22px;
+      color :antiquewhite;
+      line-height: 50px;
+      list-style-type:disc ;
+    }
+
+  
+    
+
+
+
